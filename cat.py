@@ -11,7 +11,6 @@ from abc import ABC, abstractmethod
 
 class Unit(ABC):
     """Абстрактный базовый класс для всех юнитов (персонажей и монстров)."""
-    class Unit(ABC):
     def __init__(self, strength, dexterity, constitution, wisdom, intelligence, charisma):
         self.strength = strength
         self.dexterity = dexterity
@@ -21,16 +20,16 @@ class Unit(ABC):
         self.charisma = charisma
 
     @abstractmethod
-    def calculate_max_health(self) -> int:
+    def calculate_max_health(self):
         """Вычисляет и возвращает максимальное здоровье юнита."""
         pass
 
     @abstractmethod
-    def calculate_damage(self) -> int:
+    def calculate_damage(self):
         """Вычисляет и возвращает базовый урон юнита."""
         pass
 
     @abstractmethod
-    def calculate_defense(self) -> int:
+    def calculate_defense(self):
         """Вычисляет и возвращает показатель защиты юнита."""
         pass
